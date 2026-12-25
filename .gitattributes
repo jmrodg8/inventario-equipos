@@ -1,2 +1,9 @@
-# GitHub no cuenta SQL en la barra de lenguajes si no se le indica
-*.sql linguist-language=SQL linguist-detectable
+# Finales de línea iguales en todos los sistemas
+* text=auto
+
+# SQL no cuenta en la barra de lenguajes de GitHub si no se le indica
+*.sql linguist-language=SQL linguist-detectable=true
+
+# Páginas en las que casi todo el contenido es HTML
+public/login.php linguist-language=HTML+PHP
+public/equipos.php linguist-language=HTML+PHP
