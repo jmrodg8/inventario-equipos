@@ -53,7 +53,7 @@ En este proyecto me he apoyado en herramientas de inteligencia artificial, con l
 | **SweetAlert2** | Ventana de aviso cuando una operación sale bien |
 | **Docker** | Entorno de contenedores: uno de ellos es el de la base de datos |
 
-## ⚙️ Cómo funciona
+## 🔄 Cómo funciona
 
 ```mermaid
 flowchart LR
