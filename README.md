@@ -100,17 +100,9 @@ $llave = mysqli_connect('mariadb_db', 'usuario4', 'secret0', 'crud4', 3306);
 
 ## Cómo funciona
 
-```mermaid
-flowchart TB
-    A[Inicio de sesión] --> B[Listado]
-    B --> C[Añadir]
-    B --> D[Editar]
-    B --> E[Borrar]
-    C --> V[Validación]
-    D --> V
-    V -->|datos correctos| G[(MariaDB)]
-    E --> G
-```
+<div align="center">
+<img src="capturas/funcionamiento.svg" alt="Tras iniciar sesión se llega al listado. Desde ahí se puede añadir, editar o borrar. Al añadir y editar, los datos se validan antes de guardarse en MariaDB" width="760">
+</div>
 
 **Seguridad**
 
