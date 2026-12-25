@@ -96,19 +96,19 @@ $llave = mysqli_connect('mariadb_db', 'usuario4', 'secret0', 'crud4', 3306);
 | `crud4` | Nombre de la base de datos |
 | `3306` | Puerto |
 
-> [!WARNING]
-> Los usuarios y contraseñas de este repositorio son solo para pruebas en local. No los uses en un servidor real.
+> ⚠️ **Importante:** los usuarios y contraseñas de este repositorio son solo para pruebas en local. No los uses en un servidor real.
 
 ## Cómo funciona
 
 ```mermaid
 flowchart TB
     A[Inicio de sesión] --> B[Listado]
-    B --> C[Añadir o editar]
+    B --> C[Añadir]
+    B --> D[Editar]
     B --> E[Borrar]
-    C --> V{¿Datos válidos?}
-    V -->|No| C
-    V -->|Sí| G[(MariaDB)]
+    C --> V[Validación]
+    D --> V
+    V -->|datos correctos| G[(MariaDB)]
     E --> G
 ```
 
